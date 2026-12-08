@@ -1,0 +1,7 @@
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <p class="rotulo rev">Por dentro</p>
+    <div class="galeria"><% %w[a b c d].each_with_index do |c, i| %><figure class="g-<%= c %> rev"><%= site_img(project.img("g#{i + 1}"), project.galeria_alt[i], img_size(:g)) %></figure><% end %></div>
+    <div class="celulares"><% [ 1, 2 ].each do |i| %><div class="celular rev"><%= site_img(project.img("m#{i}"), project.cel_alt[i - 1], img_size(:m)) %></div><% end %></div>
+  </div>
+</section>

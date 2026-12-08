@@ -1,0 +1,16 @@
+<section class="proj-topo">
+  <div class="wrap">
+    <a class="voltar" href="/#projetos">← Todos os projetos</a><br>
+    <span class="tag"><%= project.tag %></span>
+    <h1><%= project.titulo %></h1>
+    <p class="lead"><%= project.lead %></p>
+    <div class="acoes">
+      <a class="btn btn-zap" href="<%= project.url %>" target="_blank" rel="noopener">Ver site no ar ↗</a>
+      <% if project.tour? %><a class="btn btn-linha" href="<%= project.yt %>" target="_blank" rel="noopener">Ver o tour no YouTube ↗</a><% end %>
+    </div>
+    <div class="janela">
+      <div class="janela-barra"><i></i><i></i><i></i><span><%= project.host %></span></div>
+      <%= site_img(project.img("hero"), "Site #{project.nome}: tela inicial no computador", img_size(:hero), lazy: false) %>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+# Segredos
+/.env
+/.env.*
+!/.env.example
+/config/master.key
+/config/credentials/*.key
+
+# Logs, tmp, builds
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+!/tmp/pids/
+/tmp/pids/*
+!/tmp/pids/.keep
+
+# Bundler/local
+/.bundle
+/vendor/bundle
+.DS_Store

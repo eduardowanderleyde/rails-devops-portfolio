@@ -1,0 +1,5 @@
+<%# locals: project, hidden (aria-hidden na copia da esteira) %>
+<a class="card" href="<%= project.path %>"<% if local_assigns[:hidden] %> aria-hidden="true" tabindex="-1"<% end %>>
+  <div class="card-img"><%= site_img(project.img("card"), "Site #{project.nome}: tela inicial", img_size(:card), lazy: false) %><span class="card-ver">Ver projeto →</span></div>
+  <div class="card-info"><strong><%= project.nome %></strong><span><%= project.nicho %></span></div>
+</a>

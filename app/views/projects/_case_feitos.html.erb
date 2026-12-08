@@ -1,0 +1,7 @@
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <p class="rotulo rev">O que o site tem</p>
+    <h2 class="rev" style="font-size:clamp(32px,4.4vw,56px);font-weight:700;letter-spacing:-.04em;line-height:1"><%= project.conceito? ? "O que este projeto conceito mostra." : "Tudo que #{project.nome} precisa, em um lugar." %></h2>
+    <div class="feitos"><% project.feitos.each do |f| %><article class="feito rev"><h3><%= f["titulo"] %></h3><p><%= f["texto"] %></p></article><% end %></div>
+  </div>
+</section>

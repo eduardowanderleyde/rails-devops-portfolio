@@ -1,0 +1,11 @@
+<% content_for :head do %><script type="application/ld+json">
+<%= raw home_json_ld %>
+</script>
+<% end %><%= render "projects/hero" %>
+<%= render "projects/marquee", projects: @projects %>
+<%= render "projects/servicos" %>
+<%= render "projects/passos" %>
+<%= render "projects/sobre" %>
+<%= render "shared/cta", titulo: raw('Bora colocar o seu negócio <span class="hl">no ar?</span>'),
+      texto: "Chama no WhatsApp, conta o que você faz e a gente começa pelo primeiro esboço.",
+      msg: "Oi, Eduardo! Vi o wandercodes e quero um site." %>

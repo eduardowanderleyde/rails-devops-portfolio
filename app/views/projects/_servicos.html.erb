@@ -1,0 +1,7 @@
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <p class="rotulo rev">O que faço</p>
+    <h2 class="rev">Do primeiro esboço ao site no ar</h2>
+    <div class="servicos"><% Site.servicos.each do |s| %><article class="serv rev"><span class="n"><%= s["n"] %></span><h3><%= s["titulo"] %></h3><p><%= s["texto"] %></p></article><% end %></div>
+  </div>
+</section>

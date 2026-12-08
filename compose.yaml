@@ -1,0 +1,16 @@
+# Preview Rails do site wandercodes. Segredos ficam em .env (nao versionado).
+services:
+  wandercodes-rails:
+    build: .
+    image: wandercodes-rails:latest
+    container_name: wandercodes-rails
+    restart: unless-stopped
+    mem_limit: 512m
+    ports:
+      - "127.0.0.1:3024:3000"
+    env_file: .env
+    environment:
+      RAILS_ENV: production
+      RAILS_SERVE_STATIC_FILES: "true"
+      RAILS_MAX_THREADS: "3"
+      NOINDEX: "1"   # preview: nao indexar (tire esta linha ao promover)

@@ -1,0 +1,7 @@
+<section class="sec escuro" id="processo">
+  <div class="wrap">
+    <p class="rotulo rev">Como funciona</p>
+    <h2 class="rev">Simples assim</h2>
+    <ol class="passos"><% Site.passos.each do |s| %><li class="passo rev"><span class="n"><%= s["n"] %></span><h3><%= s["titulo"] %></h3><p><%= s["texto"] %></p></li><% end %></ol>
+  </div>
+</section>

@@ -1,0 +1,9 @@
+<section class="esteira-sec" id="projetos" aria-label="Projetos no ar">
+  <div class="esteira">
+    <div class="esteira-pista">
+      <div class="esteira-grupo"><%= render partial: "projects/card", collection: projects, as: :project %></div>
+      <div class="esteira-grupo" aria-hidden="true"><%= render partial: "projects/card", collection: projects, as: :project, locals: { hidden: true } %></div>
+    </div>
+  </div>
+  <p class="esteira-leg">Três sites reais e um projeto conceito, no ar. Clique em um pra ver o projeto por dentro.</p>
+</section>

@@ -1,0 +1,177 @@
+site:
+  nome: wandercodes
+  canonical_base: https://wandercodes.duckdns.org
+  whatsapp_numero: '5581994908227'
+  email: wandercodesdev@gmail.com
+  youtube: https://www.youtube.com/@wandercodes
+  github: https://github.com/eduardowanderleyde
+  portfolio_ia: https://eduardowanderleyde.github.io/portfolio/
+servicos:
+- n: a
+  titulo: Site de uma página
+  texto: Apresentação, serviços, fotos e contato num lugar só. Ideal para consultórios, bandas e prestadores de serviço.
+- n: b
+  titulo: Loja e ingressos
+  texto: Catálogo, carrinho, venda de ingressos e painel para você cuidar dos pedidos sem depender de ninguém.
+- n: c
+  titulo: WhatsApp e formulário
+  texto: Botão que abre a conversa com a mensagem pronta e formulário que chega no seu e-mail.
+- n: d
+  titulo: Hospedagem e domínio
+  texto: Coloco no ar com HTTPS, no seu domínio ou num endereço gratuito, e cuido das atualizações.
+passos:
+- n: '01'
+  titulo: Conversa
+  texto: Você me conta do negócio, manda fotos e textos. Se não tiver texto, eu escrevo.
+- n: '02'
+  titulo: Primeira versão
+  texto: Em poucos dias você vê o site funcionando, no computador e no celular.
+- n: '03'
+  titulo: Ajustes
+  texto: Mudamos o que precisar até ficar com a sua cara.
+- n: '04'
+  titulo: No ar
+  texto: Publico com HTTPS e te entrego um vídeo do site para divulgar.
+projects:
+- slug: toca-do-cuco
+  nome: Toca do Cuco
+  nicho: Banda de música
+  tag: Banda · Recife
+  host: tocadocuco.duckdns.org
+  url: https://tocadocuco.duckdns.org/
+  yt: https://www.youtube.com/watch?v=PF5lrPWg60A
+  titulo: Um site que abre como um show.
+  lead: 'Site da banda de cumbia, carimbó e brega: a abertura se move com a rolagem, a galeria mostra o palco e quem quer contratar pede o show direto pela página.'
+  meta: 'Site da banda Toca do Cuco, do Recife: abertura animada, galeria, press kit e pedido de show pelo WhatsApp. Projeto da wandercodes.'
+  pra_titulo: Pra uma banda que precisa ser encontrada e contratada.
+  pra:
+  - A Toca do Cuco nasceu em 2016, no Recife, e toca cumbia colombiana, carimbó paraense, lambada, brega nordestino e calypso caribenho. Quem procura a banda são produtores, organizadores de eventos e imprensa.
+  - 'O site foi pensado pra isso: mostrar o som e o visual logo de cara e deixar o caminho até o pedido de show bem curto.'
+  feitos:
+  - titulo: Abertura cinematográfica
+    texto: A tela de abertura se move conforme você rola a página, do palco até a banda.
+  - titulo: A banda
+    texto: Apresentação com a história, o repertório e o link pro Instagram.
+  - titulo: Ao vivo
+    texto: Espaço pros vídeos dos shows, com atalhos pro YouTube e pro Instagram da banda.
+  - titulo: Galeria
+    texto: Fotos da banda dentro e fora do palco, que abrem em tela cheia.
+  - titulo: Agenda e press kit
+    texto: Lugar pras próximas datas e pedido de material pra imprensa e produtores.
+  - titulo: Contratar um show
+    texto: Formulário com nome, e-mail, WhatsApp e detalhes do evento, que chega por e-mail, além do botão de WhatsApp sempre à mão.
+  galeria_alt:
+  - Abertura do site com o palco da banda
+  - Seção A banda
+  - Galeria de fotos, em mosaico
+  - Galeria de fotos, mais imagens
+  cel_alt:
+  - Site da Toca do Cuco no celular
+  - Galeria da Toca do Cuco no celular
+  conceito: false
+- slug: casa-bacurau
+  nome: Casa Bacurau
+  nicho: Espaço cultural
+  tag: Espaço cultural · Santo Amaro, Recife
+  host: casabacurau.com.br
+  url: https://casabacurau.com.br/
+  yt: https://www.youtube.com/watch?v=d-goyrjrlYI
+  titulo: Um site com a cara do estrago.
+  lead: 'Site completo do espaço cultural: agenda de eventos com venda de ingressos, lojinha com carrinho, álbum de fotos do rolê e área de administração, no domínio próprio casabacurau.com.br.'
+  meta: 'Site da Casa Bacurau, espaço cultural em Santo Amaro, Recife: agenda com ingressos, lojinha, fotos do rolê e domínio próprio. Projeto da wandercodes.'
+  pra_titulo: Pra uma casa que vive de programação toda semana.
+  pra:
+  - A Casa Bacurau, a Casinha pra quem frequenta, é um espaço cultural em Santo Amaro, no coração do Recife, com shows, discotecagem, bar, noites de jogos, karaokê e comida.
+  - Quem chega no site quer saber o que rola, comprar o ingresso, achar o endereço e os horários e, se der, levar um pedaço da casa pra casa. O site junta tudo isso no mesmo lugar, com o visual vermelho e preto da Bacurau.
+  feitos:
+  - titulo: Agenda e ingressos
+    texto: Programação da semana com venda de ingresso, pela Shotgun, e links pro Instagram.
+  - titulo: Lojinha
+    texto: Itens pra usar, presentear ou colecionar, com carrinho de compras.
+  - titulo: Fotos do rolê
+    texto: Álbum de fotos que abre em tela cheia, com link pro álbum completo.
+  - titulo: Área de administração
+    texto: Painel pra equipe cuidar do conteúdo do site.
+  - titulo: Endereço, horários e cardápio
+    texto: Endereço, horário de cada dia, botão de como chegar, e o cardápio completo e o de happy hour.
+  - titulo: Domínio próprio
+    texto: No ar em casabacurau.com.br, com HTTPS, botão de WhatsApp e redes sociais.
+  galeria_alt:
+  - Seção A Casa
+  - Lojinha da Casa Bacurau
+  - Fotos do rolê
+  - Endereço, horários e redes sociais
+  cel_alt:
+  - Site da Casa Bacurau no celular
+  - Lojinha da Casa Bacurau no celular
+  conceito: false
+- slug: dra-niedja
+  nome: Dra. Niedja Wanderley
+  nicho: Consultório pediátrico
+  tag: Consultório pediátrico · Graças, Recife
+  host: draniedja.duckdns.org
+  url: https://draniedja.duckdns.org/
+  yt: https://www.youtube.com/watch?v=OtBZA78j4-E
+  titulo: Um site acolhedor pra quem cuida de crianças.
+  lead: 'Site leve de uma página para uma pediatra com mais de 30 anos de consultório: apresentação, atendimento, fotos do consultório, avaliações das famílias e agendamento pelo WhatsApp, dentro das regras do CFM.'
+  meta: 'Site da pediatra Dra. Niedja Wanderley, no Recife: apresentação, atendimento, consultório, avaliações das famílias e agendamento pelo WhatsApp. Projeto da wandercodes.'
+  pra_titulo: Pra uma pediatra que as famílias já conhecem e precisam achar.
+  pra:
+  - A Dra. Niedja Wanderley acompanha as crianças do Recife há mais de 30 anos, desde a alta da maternidade até os 14 anos, no consultório das Graças.
+  - O site apresenta a médica, explica como é o acompanhamento e leva a mãe ou o pai direto pro WhatsApp pra agendar. Por ser publicidade médica, o texto foi escrito dentro das regras do CFM, com CRM e RQE à mostra.
+  feitos:
+  - titulo: Quem é a médica
+    texto: Formação, trajetória e títulos, contados com a voz dela.
+  - titulo: Como é o acompanhamento
+    texto: Puericultura, consulta de pediatria, do recém-nascido ao adolescente e teleconsulta.
+  - titulo: Consultório
+    texto: Galeria com fotos do espaço, pensado pra a criança chegar à vontade.
+  - titulo: Avaliações das famílias
+    texto: Depoimentos vindos do Doctoralia, com link pra ver todas as opiniões.
+  - titulo: Horários e endereço
+    texto: Horário de cada dia, endereço nas Graças e botão pra abrir no mapa.
+  - titulo: Agendamento pelo WhatsApp
+    texto: Botão em vários pontos da página, que abre a conversa com a mensagem pronta.
+  galeria_alt:
+  - Apresentação da médica
+  - Como é o acompanhamento
+  - Galeria do consultório
+  - Avaliações das famílias
+  cel_alt:
+  - Site da Dra. Niedja no celular
+  - Seção de atendimento no celular
+  conceito: false
+- slug: empresarial-aurora
+  nome: Empresarial Aurora
+  nicho: Projeto conceito
+  tag: Projeto conceito · Recife
+  host: empresarial-aurora.108-174-149-90.sslip.io
+  url: https://empresarial-aurora.108-174-149-90.sslip.io/
+  yt: ''
+  conceito: true
+  titulo: Uma torre de vidro que sobe até a vista.
+  lead: 'Projeto conceito: site de demonstração de um empreendimento corporativo fictício no Recife. A abertura sobe pela fachada de vidro até a vista da cidade e do mar, com salas de 32 a 64 m² e lajes corporativas de 420 m². Não é um cliente real.'
+  meta: 'Empresarial Aurora, projeto conceito da wandercodes: site de demonstração de uma torre corporativa fictícia no Recife, com abertura cinematográfica, salas de 32 a 64 m² e lajes de 420 m².'
+  pra_titulo: Pra mostrar o tipo de site que dá pra fazer pra um empreendimento.
+  pra:
+  - O Empresarial Aurora é um empreendimento fictício, criado como vitrine de demonstração da wandercodes. O público imaginado são corretores, imobiliárias e incorporadoras.
+  - O visual é noturno e sofisticado, com acento dourado. A tipografia do site é Fraunces com Manrope; o brief original pedia Instrument Serif e Manrope. O conceito da abertura é subir pela fachada de vidro até a vista da cidade e do mar.
+  feitos:
+  - titulo: Abertura cinematográfica
+    texto: A rolagem sobe pela fachada de vidro da torre até a vista da cidade e do mar.
+  - titulo: O empreendimento
+    texto: Apresentação de uma torre corporativa no Recife, em clima noturno e sofisticado.
+  - titulo: Salas e lajes
+    texto: Salas de 32 a 64 m² e lajes corporativas de 420 m².
+  - titulo: Visita e contato
+    texto: Passos para agendar uma visita, com formulário e botão de WhatsApp.
+  - titulo: Projeto conceito
+    texto: O rodapé deixa claro que é um empreendimento fictício, um site de demonstração criado pela wandercodes.
+  galeria_alt:
+  - Abertura do site, subindo pela fachada de vidro
+  - Seção O empreendimento
+  - Seção Salas e lajes
+  - Formulário para agendar visita
+  cel_alt:
+  - Site do Empresarial Aurora no celular
+  - Seção de visita no celular

@@ -1,0 +1,13 @@
+<%# locals: titulo (html seguro), texto, msg %>
+<section class="final">
+<div class="wrap">
+  <div class="final-card rev">
+    <h2><%= titulo %></h2>
+    <p><%= texto %></p>
+    <div class="acoes">
+      <a class="btn btn-lima" href="<%= Site.zap_url(msg) %>" target="_blank" rel="noopener"><%= zap_icon %> Chamar no WhatsApp</a>
+      <a class="btn btn-linha-claro" href="mailto:<%= Site.email %>">Mandar e-mail</a>
+    </div>
+  </div>
+</div>
+</section>
