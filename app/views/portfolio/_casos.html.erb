@@ -1,46 +1,58 @@
-<section class="sec" id="casos">
-  <div class="wrap">
-    <p class="prompt">$ docker ps</p>
+<section class="secao secao--larga" id="casos">
+  <img class="arte arte--fundo" src="/assets/img/casos.webp" alt="" loading="lazy">
+  <div class="painel painel--cabecalho revelar">
+    <span class="rotulo">03 · $ docker ps</span>
     <h2>Casos reais</h2>
-    <p class="intro">Sem ambiente de demonstração: o que está descrito aqui roda de verdade na VPS que eu administro.</p>
-    <% Site.casos.each do |c| %>
-    <article class="caso" id="<%= c["slug"] %>">
-      <header class="caso-topo">
-        <p class="rotulo"><%= c["rotulo"] %></p>
-        <h3><%= c["titulo"] %></h3>
-        <p><%= c["resumo"] %></p>
-      </header>
-      <div class="blocos">
-        <% c["blocos"].each do |b| %>
-        <section class="bloco">
-          <h4><%= b["titulo"] %></h4>
-          <ul class="lista"><% b["itens"].each do |i| %><li><%= i %></li><% end %></ul>
-        </section>
-        <% end %>
-      </div>
-      <ul class="tags tags-caso" aria-label="Tecnologias"><%= tag_list(c["stack"]) %></ul>
-      <% if c["slug"] == "hospedagem" %>
-      <div class="hospedados">
-        <p class="hospedados-t"><%= Site.sites_hospedados["intro"] %></p>
-        <ul class="sites">
-          <% Site.sites_hospedados["lista"].each do |s| %>
-          <li><a href="<%= s["url"] %>" target="_blank" rel="noopener"><strong><%= s["nome"] %></strong><span><%= s["tipo"] %></span><em><%= s["url"].sub(%r{\Ahttps://}, "").chomp("/") %> ↗</em></a></li>
-          <% end %>
-        </ul>
-      </div>
-      <% end %>
-    </article>
-    <% end %>
+    <p>Sem ambiente de demonstração: o que está descrito aqui roda de verdade na VPS que eu administro.</p>
+  </div>
 
-    <h3 class="sub-h">Outros projetos</h3>
-    <div class="outros">
-      <% Site.outros_projetos.each do |p| %>
-      <article class="outro">
-        <p class="ano"><%= p["ano"] %></p>
-        <h4><%= p["nome"] %></h4>
-        <p><%= p["texto"] %></p>
-      </article>
+  <%# Mapa 3D (WebGL). Sem WebGL, fica o texto alternativo abaixo e a lista de sites do caso 01. %>
+  <figure class="painel mapa revelar" data-mapa3d data-mapa="<%= Site.mapa_3d.to_json %>">
+    <div class="mapa-palco" aria-hidden="true"></div>
+    <figcaption class="mapa-legenda">
+      <strong>Mapa da VPS em 3D</strong>
+      <span>A placa é a VPS (Ubuntu 22.04, um projeto Docker Compose por site). Arraste para girar; no celular ele gira sozinho. Os pontos são requisições passando pelo firewall (ufw) e pelo Caddy até o container de cada site; às 03:30 o backup copia os dados.</span>
+    </figcaption>
+    <p class="mapa-sem-3d">Seu navegador não exibiu o 3D. A mesma arquitetura está descrita no caso 01 logo abaixo.</p>
+  </figure>
+
+  <% Site.casos.each do |c| %>
+  <article class="painel caso revelar" id="<%= c["slug"] %>">
+    <span class="rotulo"><%= c["rotulo"] %></span>
+    <h3 class="caso-titulo"><%= c["titulo"] %></h3>
+    <p><%= c["resumo"] %></p>
+    <div class="blocos">
+      <% c["blocos"].each do |b| %>
+      <details class="bloco" open>
+        <summary><h4><%= b["titulo"] %></h4><span class="qtd"><%= b["itens"].size %></span></summary>
+        <ul class="lista"><% b["itens"].each do |i| %><li><%= i %></li><% end %></ul>
+      </details>
       <% end %>
     </div>
+    <ul class="tags" aria-label="Tecnologias"><%= tag_list(c["stack"]) %></ul>
+    <% if c["slug"] == "hospedagem" %>
+    <div class="hospedados">
+      <p class="hospedados-t"><%= Site.sites_hospedados["intro"] %></p>
+      <ul class="sites">
+        <% Site.sites_hospedados["lista"].each do |s| %>
+        <li><a href="<%= s["url"] %>" target="_blank" rel="noopener"><strong><%= s["nome"] %></strong><span><%= s["tipo"] %></span><em><%= s["url"].sub(%r{\Ahttps://}, "").chomp("/") %> ↗</em></a></li>
+        <% end %>
+      </ul>
+    </div>
+    <% end %>
+  </article>
+  <% end %>
+
+  <div class="painel painel--cabecalho revelar">
+    <h3 class="caso-titulo">Outros projetos</h3>
+  </div>
+  <div class="cartoes">
+    <% Site.outros_projetos.each do |p| %>
+    <article class="painel cartao revelar">
+      <span class="periodo"><%= p["ano"] %></span>
+      <h3><%= p["nome"] %></h3>
+      <p><%= p["texto"] %></p>
+    </article>
+    <% end %>
   </div>
 </section>

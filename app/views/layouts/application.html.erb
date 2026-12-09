@@ -7,7 +7,12 @@
 <% end %><meta name="theme-color" content="#0a0e14">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/assets/frames/desktop/f_0001.webp" media="(min-width: 761px)">
+<link rel="preload" as="image" href="/assets/frames/mobile/f_0001.webp" media="(max-width: 760px)">
+<link rel="stylesheet" href="<%= versionado("/assets/site.css") %>">
 <title>Eduardo Wanderley · DevOps · Recife</title>
 <meta name="description" content="<%= Site.descricao %>">
 <link rel="canonical" href="<%= abs_url("/") %>">
@@ -23,13 +28,24 @@
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<% if Site.noindex? %><div class="preview-faixa" role="note">Pré-visualização: esta página não é indexada pelos buscadores.</div>
-<% end %><%= render "shared/nav" %>
+<a class="pular" href="#stack">Pular para o conteúdo</a>
+<%= render "shared/nav" %>
 <main id="conteudo">
 <%= yield %>
 </main>
 <%= render "shared/footer" %>
-<script src="/assets/site.js" defer></script>
+<a class="whats" href="<%= Site.whatsapp_url %>" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+<script>
+window.SITE = <%= raw({
+  nome: Site.nome,
+  whatsapp: { numero: Site.contato["whatsapp"], mensagem: "Oi Eduardo, vi seu portfólio de DevOps e queria conversar." },
+  contato: { email: Site.contato["email"], web3formsChave: "", assunto: "Novo contato pelo portfólio DevOps" },
+  mapa3d: versionado("/assets/infra3d.js"),
+  frames: { total: Site.frames_total, desktop: "/assets/frames/desktop/f_{n}.webp", mobile: "/assets/frames/mobile/f_{n}.webp" }
+}.to_json) %>;
+</script>
+<script src="<%= versionado("/assets/site.js") %>" defer></script>
 </body>
 </html>

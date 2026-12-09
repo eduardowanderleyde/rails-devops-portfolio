@@ -1,6 +1,6 @@
 # MEMORY.md – portfólio DevOps do Eduardo Wanderley
 
-Documento de memória do projeto: decisões e porquês, stack, infraestrutura, deploy/rollback, fontes de cada informação, o que ficou de fora e o que está pendente. Última atualização: 2026-12-08.
+Documento de memória do projeto: decisões e porquês, stack, infraestrutura, deploy/rollback, fontes de cada informação, o que ficou de fora e o que está pendente. Última atualização: 2026-12-08 (versão cinematográfica + mapa 3D).
 
 > Este arquivo é público (repositório público). Por isso **não** contém porta SSH, IP do servidor, nomes de chaves nem segredos.
 
@@ -14,7 +14,7 @@ Status: **preview**, com `noindex` ligado, até o Eduardo aprovar.
 |---|---|
 | Rails 8.1 sem Active Record, sem banco | Site 100% de conteúdo; menos peças para operar e para dar errado. |
 | Conteúdo em `config/site.yml` + um controller + parciais | Estrutura simples de manter; trocar texto não exige mexer em HTML. |
-| CSS/JS simples em `public/assets` (sem Propshaft/Node) | Sem etapa de build, imagem Docker menor, carregamento rápido. Fontes do sistema (sem download de webfont). |
+| CSS/JS simples em `public/assets` (sem Propshaft/Node) | Sem etapa de build, imagem Docker menor. Desde 08/12 usa as fontes Geist e Geist Mono (Google Fonts). |
 | Português (Brasil) apenas; sem alternância EN | Pedido principal; a alternância adicionaria risco de texto divergente. |
 | Visual escuro e técnico (terminal, fonte mono, grade sutil) | Diferenciar da WanderCodes e passar o perfil DevOps. Contraste de texto alto, foco visível, `prefers-reduced-motion`, link "pular para o conteúdo". |
 | Indicador de status chama `/up` de verdade | Evita um selo decorativo falso: é uma consulta real ao health check da própria aplicação, feita no navegador a cada visita (mostra a latência medida ali). |
@@ -24,6 +24,11 @@ Status: **preview**, com `noindex` ligado, até o Eduardo aprovar.
 | `CANONICAL_BASE` via variável de ambiente | Mantém o domínio/IP do servidor fora do repositório público. |
 | Container sem privilégios, `mem_limit: 512m`, porta só em `127.0.0.1` | Mesmas práticas da VPS; só o Caddy expõe o serviço. |
 | `force_ssl` desligado no Rails | O Caddy já redireciona HTTP→HTTPS; `assume_ssl` fica ligado. |
+| Abertura cinematográfica (08/12) | Vídeo de 8 s fatiado em 150 quadros que andam com a rolagem: Recife às 3h → a janela verde → o rack. Conceito "o que roda enquanto a cidade dorme" (gancho: backup às 03:30). Texto sempre em painel, sem nada inventado. |
+| Mapa 3D da VPS em Three.js (08/12) | 3D com função: mostra a arquitetura real do caso 01 (internet → ufw 22/80/443 → Caddy → um container por site → backup 03:30), com os sites lidos do `site.yml`. Three.js r170 guardado em `public/vendor/three` (sem CDN, versão fixa). Só baixa quando a seção chega perto da tela; só anima com ela visível. |
+| 3D: giro limitado e sem zoom | Vaivém numa faixa frontal (de costas os nomes se acumulavam); zoom desligado para a roda do mouse rolar a página; no toque o mapa não captura o dedo (a página rola) e os nomes dos containers aparecem quando chega uma requisição. |
+| CSS/JS com versão no endereço (`?v=` data do arquivo) | `public/` é servido com cache de 1 hora; sem a versão, quem já tinha aberto o site recebia HTML novo com JS velho e a rolagem não funcionava (aconteceu em 08/12). Helper `versionado` em `application_helper.rb`; o `infra3d.js` também vai versionado via `window.SITE.mapa3d`. |
+| Peso da abertura | Quadros recomprimidos: computador 1600 px (8,5 MB no total, carregados aos poucos), celular 900×960 recortado no centro (5,7 MB). Primeira carga medida: 7,6 MB no computador, 1,3 MB no celular. |
 
 ## 3. Stack e versões
 - Ruby 3.4.x, Rails 8.1.4.x, Puma 8.x (versões exatas no `Gemfile.lock`)
@@ -85,6 +90,9 @@ curl -i http://127.0.0.1:3024/up   # 200
 - **Empresarial Aurora** (projeto conceito): fora da lista de sites hospedados por ser demonstração fictícia.
 - **Dados sensíveis**: porta SSH, IP, nomes de chaves, caminhos de segredos, regras exatas do firewall além de "SSH, HTTP e HTTPS".
 
+## 7.1 Mídia da abertura (para não gerar de novo)
+Fontes fora do repositório, em `~/Sites/devops-portfolio-cine/` na VPS: `brief.json`, `fonte/quadro-chave.jpg` (Gemini Nano Banana 2.1), `fonte/abertura.mp4` (Veo 3.1, 8 s, 1080p, US$ 1,60), imagens das seções (1K, ~US$ 0,04 cada) e `fonte/style.txt` (bloco de estilo dos prompts). Para refazer os quadros: `ffmpeg -i abertura.mp4 -vf "fps=18.75,scale=1600:-2" -c:v libwebp -quality 70 public/assets/frames/desktop/f_%04d.webp` (celular: `scale=-2:960,crop=900:960`, qualidade 66).
+
 ## 8. Pendências
 1. Aprovação do Eduardo para sair do preview (`noindex`) e escolha do endereço final (domínio próprio ou DuckDNS).
 2. Confirmar se o **telefone/WhatsApp** deve aparecer publicamente (está no CV e na seção Contato). Para remover: apagar o item na `_contato.html.erb` e a chave `telefone`/`whatsapp` do YAML.
@@ -92,3 +100,4 @@ curl -i http://127.0.0.1:3024/up   # 200
 4. Decidir sobre o case do fleet-ai (precisa de fonte para descrever).
 5. Opcional: cópia off-site dos backups (hoje só no próprio servidor), e então citá-la no caso 01.
 6. Opcional: testes automatizados e CI (hoje só há o health check do container).
+7. Formulário de contato (FormSubmit): o primeiro envio manda um e-mail de ativação para o endereço de destino; é preciso clicar em "Activate" uma vez.

@@ -1,27 +1,35 @@
-<section class="hero" id="inicio">
-  <div class="wrap hero-grid">
-    <div>
-      <p class="prompt"><span class="verde">~</span> $ whoami</p>
-      <h1><%= Site.nome %><br><span class="destaque">DevOps</span><span class="cursor" aria-hidden="true">_</span></h1>
-      <p class="lead"><%= Site.hero["pitch"] %></p>
-      <p class="sub"><%= Site.hero["complemento"] %></p>
-      <div class="acoes">
-        <a class="btn btn-prim" href="#casos">Ver casos reais</a>
-        <a class="btn" href="#contato">Contato</a>
+<%# Abertura: o vídeo (Recife às 3h → janela → rack) anda com a rolagem. %>
+<section id="inicio" class="cine" style="--altura: 440vh" aria-label="Abertura">
+  <div class="cine-palco">
+    <canvas class="cine-canvas" aria-hidden="true"></canvas>
+    <div class="cine-vinheta"></div>
+
+    <div class="momento" data-de="0" data-ate="0.3">
+      <div class="painel painel--vidro">
+        <p class="prompt"><span class="verde">~</span> $ whoami</p>
+        <h1 class="titulo-abertura"><%= Site.nome %><br><span class="destaque-verde">DevOps</span><span class="cursor" aria-hidden="true">_</span></h1>
+        <p class="apoio"><%= Site.local %>. CI/CD no GitLab, Docker, Linux, automação e monitoramento.</p>
       </div>
     </div>
-    <aside class="terminal" aria-label="Resumo em formato de terminal">
-      <div class="terminal-barra"><i></i><i></i><i></i><span>visitante@devops: ~</span></div>
-      <div class="terminal-corpo">
-        <p><span class="verde">$</span> whoami</p>
-        <p class="saida"><%= Site.nome.downcase.tr(" ", "-") %></p>
-        <p><span class="verde">$</span> cat role.txt</p>
-        <p class="saida">DevOps · <%= Site.local %></p>
-        <p><span class="verde">$</span> cat stack.txt</p>
-        <p class="saida">Docker · Docker Compose · Linux · GitLab CI/CD · Caddy · Python · cron</p>
-        <p><span class="verde">$</span> curl -sI /up</p>
-        <p class="saida" data-terminal-status>aguardando…</p>
+
+    <div class="momento momento--direita" data-de="0.36" data-ate="0.66">
+      <div class="painel painel--vidro">
+        <p class="prompt">$ crontab -l</p>
+        <p class="destaque">Às 03:30 o backup roda. O HTTPS se renova sozinho. O firewall fica fechado.</p>
       </div>
-    </aside>
+    </div>
+
+    <div class="momento momento--centro" data-de="0.74" data-ate="1">
+      <div class="painel painel--vidro">
+        <p class="destaque">Tudo isso roda numa VPS que eu opero. Inclusive esta página.</p>
+        <p class="ao-vivo"><span class="ponto" aria-hidden="true"></span><span data-terminal-status>consultando /up…</span></p>
+        <div class="acoes">
+          <a href="#casos" class="botao">Ver casos reais</a>
+          <a href="#contato" class="botao botao--linha">Contato</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="cine-dica" aria-hidden="true"><span></span>role</div>
   </div>
 </section>

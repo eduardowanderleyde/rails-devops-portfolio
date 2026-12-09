@@ -11,7 +11,9 @@ O indicador de status no topo consulta de verdade a rota `/up` da aplicação.
 ## Stack
 - Ruby 3.4, Rails 8.1 (sem Active Record, sem banco de dados, sem pipeline de assets), Puma
 - Conteúdo em `config/site.yml`; um controller (`PortfolioController`) e parciais ERB
-- CSS e JS simples em `public/assets/` (sem build, sem dependências de front-end, fontes do sistema)
+- CSS e JS simples em `public/assets/` (sem build e sem Node); fontes Geist e Geist Mono
+- Abertura cinematográfica: vídeo fatiado em quadros WebP (`public/assets/frames/`) que andam com a rolagem
+- Mapa 3D da VPS com Three.js r170, servido localmente (`public/vendor/three/`), carregado sob demanda (`public/assets/infra3d.js`)
 - Docker multi-stage, usuário sem privilégios, `HEALTHCHECK`, `mem_limit: 512m`
 - Rotas: `/`, `/up`, `/sitemap.xml`, `/robots.txt`
 

@@ -1,14 +1,16 @@
-<section class="sec" id="stack">
-  <div class="wrap">
-    <p class="prompt">$ ls ~/stack</p>
+<section class="secao secao--larga" id="stack">
+  <img class="arte arte--fundo" src="/assets/img/stack.webp" alt="" loading="lazy">
+  <div class="painel painel--cabecalho revelar">
+    <span class="rotulo">01 · $ ls ~/stack</span>
     <h2>Stack</h2>
-    <div class="skills">
-      <% Site.skills.each do |s| %>
-      <article class="skill">
-        <h3><%= s["label"] %></h3>
-        <ul class="tags"><%= tag_list(s["itens"]) %></ul>
-      </article>
-      <% end %>
-    </div>
+    <p>O que uso no trabalho e na VPS que mantenho.</p>
+  </div>
+  <div class="cartoes cartoes--4">
+    <% Site.skills.each do |s| %>
+    <article class="painel cartao revelar">
+      <h3><%= s["label"] %></h3>
+      <ul class="tags"><%= tag_list(s["itens"]) %></ul>
+    </article>
+    <% end %>
   </div>
 </section>

@@ -1,13 +1,12 @@
 <header class="topo">
-  <nav class="nav" aria-label="Principal">
-    <a class="marca" href="/"><span aria-hidden="true">&gt;_</span> eduardo<span class="marca-sub">.devops</span></a>
-    <ul class="nav-links">
-      <li><a href="#stack">Stack</a></li>
-      <li><a href="#experiencia">Experiência</a></li>
-      <li><a href="#casos">Casos</a></li>
-      <li><a href="#formacao">Formação</a></li>
-      <li><a href="#contato">Contato</a></li>
-    </ul>
-    <%= render "shared/status" %>
+  <a class="marca" href="#inicio"><span class="verde" aria-hidden="true">&gt;_</span> eduardo<span class="marca-sub">.devops</span></a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#stack">Stack</a>
+    <a href="#experiencia">Experiência</a>
+    <a href="#casos">Casos</a>
+    <a href="#formacao">Formação</a>
+    <a href="#contato" class="menu-cta">Contato</a>
   </nav>
+  <%= render "shared/status" %>
+  <div class="progresso" aria-hidden="true"><span data-progresso></span></div>
 </header>

@@ -1,21 +1,22 @@
-<section class="sec" id="experiencia">
-  <div class="wrap">
-    <p class="prompt">$ git log --oneline experiencia</p>
-    <h2>Experiência</h2>
-    <ol class="linha">
-      <% Site.experiencia.each do |e| %>
-      <li class="marco">
-        <div class="marco-topo">
-          <h3><%= e["empresa"] %></h3>
-          <span class="periodo"><%= e["periodo"] %></span>
-        </div>
-        <p class="cargo"><%= e["cargo"] %></p>
-        <ul class="lista">
-          <% e["destaques"].each do |d| %><li><%= d %></li>
-          <% end %>
-        </ul>
-      </li>
-      <% end %>
-    </ol>
+<section class="secao" id="experiencia">
+  <img class="arte arte--direita" src="/assets/img/experiencia.webp" alt="" loading="lazy">
+  <div class="secao-grade secao-grade--larga">
+    <div class="painel revelar">
+      <span class="rotulo">02 · $ git log --oneline experiencia</span>
+      <h2>Experiência</h2>
+      <ol class="linha">
+        <% Site.experiencia.each do |e| %>
+        <% atual = e["periodo"].include?("atual") %>
+        <li class="marco<%= " marco-atual" if atual %>">
+          <div class="marco-topo">
+            <h3><%= e["empresa"] %><% if atual %> <span class="selo">atual</span><% end %></h3>
+            <span class="periodo"><%= e["periodo"] %></span>
+          </div>
+          <p class="cargo"><%= e["cargo"] %></p>
+          <ul class="lista"><% e["destaques"].each do |d| %><li><%= d %></li><% end %></ul>
+        </li>
+        <% end %>
+      </ol>
+    </div>
   </div>
 </section>

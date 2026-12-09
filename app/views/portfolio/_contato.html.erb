@@ -1,14 +1,35 @@
-<section class="sec" id="contato">
-  <div class="wrap">
-    <p class="prompt">$ ./contato.sh</p>
+<section class="secao secao--contato" id="contato">
+  <img class="arte arte--fundo arte--suave" src="/assets/img/contato.webp" alt="" loading="lazy">
+  <div class="painel painel--form revelar">
+    <span class="rotulo">05 · $ ./contato.sh</span>
     <h2>Contato</h2>
-    <p class="intro">Estou em <%= Site.local %>. Me chame por qualquer um destes canais.</p>
-    <ul class="contatos">
-      <li><a class="btn btn-prim" href="mailto:<%= Site.contato["email"] %>">E-mail<span><%= Site.contato["email"] %></span></a></li>
-      <li><a class="btn" href="<%= Site.contato["linkedin"] %>" target="_blank" rel="noopener">LinkedIn<span>edu-wanderley ↗</span></a></li>
-      <li><a class="btn" href="<%= Site.contato["github"] %>" target="_blank" rel="noopener">GitHub<span>eduardowanderleyde ↗</span></a></li>
-      <li><a class="btn" href="<%= Site.whatsapp_url %>" target="_blank" rel="noopener">WhatsApp<span><%= Site.contato["telefone"] %> ↗</span></a></li>
-      <li><a class="btn" href="<%= Site.contato["portfolio_ia"] %>" target="_blank" rel="noopener">Portfólio de IA e robótica<span>github.io ↗</span></a></li>
+    <p>Estou em <%= Site.local %>. Escreva por aqui ou use um dos canais abaixo.</p>
+    <form class="form" novalidate>
+      <div class="campo">
+        <label for="f-nome">Nome</label>
+        <input id="f-nome" name="nome" autocomplete="name" required>
+      </div>
+      <div class="campo">
+        <label for="f-email">E-mail</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="campo campo--inteiro">
+        <label for="f-empresa">Empresa ou vaga (opcional)</label>
+        <input id="f-empresa" name="empresa" autocomplete="organization">
+      </div>
+      <div class="campo campo--inteiro">
+        <label for="f-msg">Mensagem</label>
+        <textarea id="f-msg" name="mensagem" rows="4" required></textarea>
+      </div>
+      <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="botao campo--inteiro">Enviar</button>
+      <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+    </form>
+    <ul class="canais">
+      <li><a href="mailto:<%= Site.contato["email"] %>">E-mail<span><%= Site.contato["email"] %></span></a></li>
+      <li><a href="<%= Site.contato["linkedin"] %>" target="_blank" rel="noopener">LinkedIn<span>edu-wanderley ↗</span></a></li>
+      <li><a href="<%= Site.contato["github"] %>" target="_blank" rel="noopener">GitHub<span>eduardowanderleyde ↗</span></a></li>
+      <li><a href="<%= Site.contato["portfolio_ia"] %>" target="_blank" rel="noopener">IA e robótica<span>github.io ↗</span></a></li>
     </ul>
   </div>
 </section>

@@ -1,7 +1,7 @@
 <footer class="rodape">
-  <div class="wrap rodape-in">
-    <span>&gt;_ Eduardo Wanderley · <%= Site.local %></span>
-    <span class="mono">Rails <%= Rails.version %> · Ruby <%= RUBY_VERSION %> · Docker · Caddy</span>
-    <span>© <span data-ano>2026</span></span>
+  <div class="painel rodape-painel">
+    <span class="marca"><span class="verde">&gt;_</span> Eduardo Wanderley · <%= Site.local %></span>
+    <span class="mono">Rails <%= Rails.version %> · Ruby <%= RUBY_VERSION %> · Docker · Caddy · Three.js</span>
+    <span>© <span data-ano>2026</span><% if Site.noindex? %> · pré-visualização, não indexada<% end %></span>
   </div>
 </footer>

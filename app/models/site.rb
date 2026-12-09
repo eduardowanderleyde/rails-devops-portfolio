@@ -24,6 +24,20 @@ class Site
     # Preview: NOINDEX=1 bloqueia buscadores (meta, header e robots.txt).
     def noindex? = ENV["NOINDEX"] == "1"
 
+    # Quantidade de quadros da abertura (gerado pelo fatiamento do vídeo em public/assets/frames).
+    def frames_total
+      @frames_total ||= JSON.parse(Rails.root.join("public/assets/frames/frames.json").read).fetch("total")
+    rescue Errno::ENOENT
+      0
+    end
+
+    # Dados do mapa 3D da VPS: os sites hospedados mais este portfólio.
+    def mapa_3d
+      sites = sites_hospedados["lista"].map { |s| { nome: s["nome"], tipo: s["tipo"], url: s["url"] } }
+      sites << { nome: "Este portfólio", tipo: "Rails 8.1 + Puma", url: "/" }
+      { sites: sites }
+    end
+
     def whatsapp_url
       "https://wa.me/#{contato.fetch('whatsapp')}"
     end
