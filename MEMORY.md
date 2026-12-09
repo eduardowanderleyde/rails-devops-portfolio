@@ -7,7 +7,7 @@ Documento de memória do projeto: decisões e porquês, stack, infraestrutura, d
 ## 1. O que é
 Portfólio pessoal do Eduardo para candidaturas de emprego na área de DevOps, em Rails. Substituiu a versão anterior deste mesmo app, que era uma cópia em Rails do site da WanderCodes (recuperável pela tag `wandercodes-v1`). O site estático da WanderCodes no ar **não foi tocado**.
 
-Status: **preview**, com `noindex` ligado, até o Eduardo aprovar.
+Status: **público** desde 08/12/2026 (aprovado pelo Eduardo): `noindex` desligado no `compose.yaml` e no Caddy. Endereço: subdomínio `sslip.io` da VPS (sem domínio próprio por enquanto).
 
 ## 2. Decisões e porquês
 | Decisão | Por quê |
@@ -20,7 +20,7 @@ Status: **preview**, com `noindex` ligado, até o Eduardo aprovar.
 | Indicador de status chama `/up` de verdade | Evita um selo decorativo falso: é uma consulta real ao health check da própria aplicação, feita no navegador a cada visita (mostra a latência medida ali). |
 | Só fatos reais, sem métricas | Regra do Eduardo: nada de números, empresas, certificações ou depoimentos inventados. |
 | Casos baseados na infra que realmente roda | Descrição feita por inspeção somente-leitura da VPS; nada de porta SSH, IP, nomes de chaves ou caminhos de segredos. |
-| `NOINDEX=1` no preview | Meta robots + header `X-Robots-Tag` + `robots.txt` com `Disallow: /`, até aprovação. |
+| `NOINDEX=1` no preview (desligado em 08/12) | Meta robots + header `X-Robots-Tag` + `robots.txt` com `Disallow: /`. Continua disponível: para voltar ao preview, recolocar `NOINDEX: "1"` no `compose.yaml` e o `header_down X-Robots-Tag` no Caddy (backup `*.caddy.bak-20261208-noindex` no servidor). |
 | `CANONICAL_BASE` via variável de ambiente | Mantém o domínio/IP do servidor fora do repositório público. |
 | Container sem privilégios, `mem_limit: 512m`, porta só em `127.0.0.1` | Mesmas práticas da VPS; só o Caddy expõe o serviço. |
 | `force_ssl` desligado no Rails | O Caddy já redireciona HTTP→HTTPS; `assume_ssl` fica ligado. |
@@ -94,7 +94,7 @@ curl -i http://127.0.0.1:3024/up   # 200
 Fontes fora do repositório, em `~/Sites/devops-portfolio-cine/` na VPS: `brief.json`, `fonte/quadro-chave.jpg` (Gemini Nano Banana 2.1), `fonte/abertura.mp4` (Veo 3.1, 8 s, 1080p, US$ 1,60), imagens das seções (1K, ~US$ 0,04 cada) e `fonte/style.txt` (bloco de estilo dos prompts). Para refazer os quadros: `ffmpeg -i abertura.mp4 -vf "fps=18.75,scale=1600:-2" -c:v libwebp -quality 70 public/assets/frames/desktop/f_%04d.webp` (celular: `scale=-2:960,crop=900:960`, qualidade 66).
 
 ## 8. Pendências
-1. Aprovação do Eduardo para sair do preview (`noindex`) e escolha do endereço final (domínio próprio ou DuckDNS).
+1. ~~Sair do preview~~ (feito em 08/12). Falta escolher um endereço definitivo (domínio próprio ou DuckDNS); ao trocar, ajustar `CANONICAL_BASE` no `.env` e criar o arquivo do Caddy.
 2. Confirmar se o **telefone/WhatsApp** deve aparecer publicamente (está no CV e na seção Contato). Para remover: apagar o item na `_contato.html.erb` e a chave `telefone`/`whatsapp` do YAML.
 3. Decidir se publica o PDF do CV e/ou uma versão em inglês.
 4. Decidir sobre o case do fleet-ai (precisa de fonte para descrever).
