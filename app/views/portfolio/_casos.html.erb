@@ -1,0 +1,46 @@
+<section class="sec" id="casos">
+  <div class="wrap">
+    <p class="prompt">$ docker ps</p>
+    <h2>Casos reais</h2>
+    <p class="intro">Sem ambiente de demonstração: o que está descrito aqui roda de verdade na VPS que eu administro.</p>
+    <% Site.casos.each do |c| %>
+    <article class="caso" id="<%= c["slug"] %>">
+      <header class="caso-topo">
+        <p class="rotulo"><%= c["rotulo"] %></p>
+        <h3><%= c["titulo"] %></h3>
+        <p><%= c["resumo"] %></p>
+      </header>
+      <div class="blocos">
+        <% c["blocos"].each do |b| %>
+        <section class="bloco">
+          <h4><%= b["titulo"] %></h4>
+          <ul class="lista"><% b["itens"].each do |i| %><li><%= i %></li><% end %></ul>
+        </section>
+        <% end %>
+      </div>
+      <ul class="tags tags-caso" aria-label="Tecnologias"><%= tag_list(c["stack"]) %></ul>
+      <% if c["slug"] == "hospedagem" %>
+      <div class="hospedados">
+        <p class="hospedados-t"><%= Site.sites_hospedados["intro"] %></p>
+        <ul class="sites">
+          <% Site.sites_hospedados["lista"].each do |s| %>
+          <li><a href="<%= s["url"] %>" target="_blank" rel="noopener"><strong><%= s["nome"] %></strong><span><%= s["tipo"] %></span><em><%= s["url"].sub(%r{\Ahttps://}, "").chomp("/") %> ↗</em></a></li>
+          <% end %>
+        </ul>
+      </div>
+      <% end %>
+    </article>
+    <% end %>
+
+    <h3 class="sub-h">Outros projetos</h3>
+    <div class="outros">
+      <% Site.outros_projetos.each do |p| %>
+      <article class="outro">
+        <p class="ano"><%= p["ano"] %></p>
+        <h4><%= p["nome"] %></h4>
+        <p><%= p["texto"] %></p>
+      </article>
+      <% end %>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,12 @@
+<section class="sec" id="formacao">
+  <div class="wrap">
+    <p class="prompt">$ cat formacao.txt</p>
+    <h2>Formação</h2>
+    <ul class="formacao">
+      <% Site.educacao.each do |e| %>
+      <li><span class="periodo"><%= e["periodo"] %></span><div><strong><%= e["curso"] %></strong><span><%= e["instituicao"] %></span></div></li>
+      <% end %>
+    </ul>
+    <p class="idiomas"><strong>Idiomas:</strong> <%= Site.idiomas %>.</p>
+  </div>
+</section>

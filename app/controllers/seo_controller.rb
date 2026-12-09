@@ -1,11 +1,11 @@
 class SeoController < ApplicationController
-  # GET /sitemap.xml -- mesmas URLs do site no ar (canonical_base)
+  # GET /sitemap.xml
   def sitemap
-    @urls = [ "/" ] + Project.all.map { |p| "/portfolio/#{p.slug}/" }
+    @urls = [ "/" ]
     render formats: :xml
   end
 
-  # GET /robots.txt -- no preview (NOINDEX=1) bloqueia tudo; fora dele, igual ao site no ar
+  # GET /robots.txt -- no preview (NOINDEX=1) bloqueia tudo.
   def robots
     body = if Site.noindex?
       "User-agent: *\nDisallow: /\n"

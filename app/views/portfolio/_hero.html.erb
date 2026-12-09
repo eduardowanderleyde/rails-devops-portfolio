@@ -1,0 +1,27 @@
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="prompt"><span class="verde">~</span> $ whoami</p>
+      <h1><%= Site.nome %><br><span class="destaque">DevOps</span><span class="cursor" aria-hidden="true">_</span></h1>
+      <p class="lead"><%= Site.hero["pitch"] %></p>
+      <p class="sub"><%= Site.hero["complemento"] %></p>
+      <div class="acoes">
+        <a class="btn btn-prim" href="#casos">Ver casos reais</a>
+        <a class="btn" href="#contato">Contato</a>
+      </div>
+    </div>
+    <aside class="terminal" aria-label="Resumo em formato de terminal">
+      <div class="terminal-barra"><i></i><i></i><i></i><span>visitante@devops: ~</span></div>
+      <div class="terminal-corpo">
+        <p><span class="verde">$</span> whoami</p>
+        <p class="saida"><%= Site.nome.downcase.tr(" ", "-") %></p>
+        <p><span class="verde">$</span> cat role.txt</p>
+        <p class="saida">DevOps · <%= Site.local %></p>
+        <p><span class="verde">$</span> cat stack.txt</p>
+        <p class="saida">Docker · Docker Compose · Linux · GitLab CI/CD · Caddy · Python · cron</p>
+        <p><span class="verde">$</span> curl -sI /up</p>
+        <p class="saida" data-terminal-status>aguardando…</p>
+      </div>
+    </aside>
+  </div>
+</section>

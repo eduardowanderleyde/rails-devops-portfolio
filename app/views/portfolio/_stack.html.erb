@@ -1,0 +1,14 @@
+<section class="sec" id="stack">
+  <div class="wrap">
+    <p class="prompt">$ ls ~/stack</p>
+    <h2>Stack</h2>
+    <div class="skills">
+      <% Site.skills.each do |s| %>
+      <article class="skill">
+        <h3><%= s["label"] %></h3>
+        <ul class="tags"><%= tag_list(s["itens"]) %></ul>
+      </article>
+      <% end %>
+    </div>
+  </div>
+</section>

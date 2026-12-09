@@ -1,9 +1,10 @@
-# Preview Rails do site wandercodes. Segredos ficam em .env (nao versionado).
+# Portfólio DevOps (Rails). Segredos ficam em .env (fora do Git).
+name: devops-portfolio
 services:
-  wandercodes-rails:
+  devops-portfolio:
     build: .
-    image: wandercodes-rails:latest
-    container_name: wandercodes-rails
+    image: devops-portfolio:latest
+    container_name: devops-portfolio
     restart: unless-stopped
     mem_limit: 512m
     ports:
@@ -13,4 +14,4 @@ services:
       RAILS_ENV: production
       RAILS_SERVE_STATIC_FILES: "true"
       RAILS_MAX_THREADS: "3"
-      NOINDEX: "1"   # preview: nao indexar (tire esta linha ao promover)
+      NOINDEX: "1"   # preview: não indexar (remova esta linha ao publicar de verdade)

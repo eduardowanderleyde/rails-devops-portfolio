@@ -1,0 +1,13 @@
+# Exemplo de arquivo para o Caddy (um arquivo por domínio, importado de sites/*.caddy).
+# Troque o domínio. O Caddy emite e renova o certificado Let's Encrypt sozinho.
+http://seu-dominio.example {
+	redir https://{host}{uri} permanent
+}
+
+seu-dominio.example {
+	encode gzip
+	reverse_proxy 127.0.0.1:3024 {
+		# preview: não indexar (remova ao publicar de verdade)
+		header_down X-Robots-Tag "noindex, nofollow"
+	}
+}

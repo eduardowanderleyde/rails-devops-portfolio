@@ -4,30 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <% if Site.noindex? %><meta name="robots" content="noindex, nofollow">
-<% end %><meta name="theme-color" content="#f4f2ec">
+<% end %><meta name="theme-color" content="#0a0e14">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/sg-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/sg-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
-<script>document.documentElement.classList.add("js")</script>
-<title><%= @page_title %></title>
-<meta name="description" content="<%= @page_description %>">
-<link rel="canonical" href="<%= abs_url(@page_path) %>">
-<meta property="og:type" content="<%= @og_type %>">
+<title>Eduardo Wanderley · DevOps · Recife</title>
+<meta name="description" content="<%= Site.descricao %>">
+<link rel="canonical" href="<%= abs_url("/") %>">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="wandercodes">
-<meta property="og:url" content="<%= abs_url(@page_path) %>">
-<meta property="og:title" content="<%= @og_title %>">
-<meta property="og:description" content="<%= @og_description %>">
-<meta property="og:image" content="<%= abs_url(@og_image) %>">
-<% if @og_image_size %><meta property="og:image:width" content="<%= @og_image_size[0] %>">
-<meta property="og:image:height" content="<%= @og_image_size[1] %>">
-<% end %><meta name="twitter:card" content="summary_large_image">
-<%= yield :head %></head>
+<meta property="og:site_name" content="Eduardo Wanderley">
+<meta property="og:url" content="<%= abs_url("/") %>">
+<meta property="og:title" content="Eduardo Wanderley · DevOps">
+<meta property="og:description" content="<%= Site.descricao %>">
+<meta property="og:image" content="<%= abs_url("/og.png") %>">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
 <body>
-<%= render "shared/nav", home: @home %>
-<main>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<% if Site.noindex? %><div class="preview-faixa" role="note">Pré-visualização: esta página não é indexada pelos buscadores.</div>
+<% end %><%= render "shared/nav" %>
+<main id="conteudo">
 <%= yield %>
 </main>
 <%= render "shared/footer" %>

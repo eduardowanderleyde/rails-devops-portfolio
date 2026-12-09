@@ -1,0 +1,14 @@
+<section class="sec" id="contato">
+  <div class="wrap">
+    <p class="prompt">$ ./contato.sh</p>
+    <h2>Contato</h2>
+    <p class="intro">Estou em <%= Site.local %>. Me chame por qualquer um destes canais.</p>
+    <ul class="contatos">
+      <li><a class="btn btn-prim" href="mailto:<%= Site.contato["email"] %>">E-mail<span><%= Site.contato["email"] %></span></a></li>
+      <li><a class="btn" href="<%= Site.contato["linkedin"] %>" target="_blank" rel="noopener">LinkedIn<span>edu-wanderley ↗</span></a></li>
+      <li><a class="btn" href="<%= Site.contato["github"] %>" target="_blank" rel="noopener">GitHub<span>eduardowanderleyde ↗</span></a></li>
+      <li><a class="btn" href="<%= Site.whatsapp_url %>" target="_blank" rel="noopener">WhatsApp<span><%= Site.contato["telefone"] %> ↗</span></a></li>
+      <li><a class="btn" href="<%= Site.contato["portfolio_ia"] %>" target="_blank" rel="noopener">Portfólio de IA e robótica<span>github.io ↗</span></a></li>
+    </ul>
+  </div>
+</section>

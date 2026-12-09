@@ -1,12 +1,13 @@
-<% pre = home ? "" : "/" %><header>
-<nav class="nav" aria-label="Principal">
-  <a class="marca" href="/"><b>&gt;_</b> wandercodes</a>
-  <div class="nav-links">
-    <a href="<%= pre %>#projetos">Projetos</a>
-    <a href="<%= pre %>#servicos">O que faço</a>
-    <a href="<%= pre %>#processo">Como funciona</a>
-    <a href="<%= pre %>#sobre">Sobre</a>
-  </div>
-  <a class="nav-cta" href="<%= Site.zap_padrao %>" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-</nav>
+<header class="topo">
+  <nav class="nav" aria-label="Principal">
+    <a class="marca" href="/"><span aria-hidden="true">&gt;_</span> eduardo<span class="marca-sub">.devops</span></a>
+    <ul class="nav-links">
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#casos">Casos</a></li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <%= render "shared/status" %>
+  </nav>
 </header>

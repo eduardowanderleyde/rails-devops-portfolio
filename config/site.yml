@@ -1,177 +1,164 @@
+# Todos os dados do portfólio. Fontes: o CV em PT-BR (versão DevOps) do Eduardo e a inspeção
+# somente-leitura da VPS (ver MEMORY.md). Nada aqui é inventado: sem métricas, certificações ou depoimentos.
 site:
-  nome: wandercodes
-  canonical_base: https://wandercodes.duckdns.org
-  whatsapp_numero: '5581994908227'
-  email: wandercodesdev@gmail.com
-  youtube: https://www.youtube.com/@wandercodes
+  nome: Eduardo Wanderley
+  titulo: DevOps
+  local: Recife, PE
+  descricao: "Portfólio de Eduardo Wanderley, DevOps em Recife: CI/CD, Docker, Linux, automação e monitoramento, com casos reais de hospedagem em VPS."
+
+contato:
+  email: wanderley.eduardo@gmail.com
+  linkedin: https://www.linkedin.com/in/edu-wanderley
   github: https://github.com/eduardowanderleyde
   portfolio_ia: https://eduardowanderleyde.github.io/portfolio/
-servicos:
-- n: a
-  titulo: Site de uma página
-  texto: Apresentação, serviços, fotos e contato num lugar só. Ideal para consultórios, bandas e prestadores de serviço.
-- n: b
-  titulo: Loja e ingressos
-  texto: Catálogo, carrinho, venda de ingressos e painel para você cuidar dos pedidos sem depender de ninguém.
-- n: c
-  titulo: WhatsApp e formulário
-  texto: Botão que abre a conversa com a mensagem pronta e formulário que chega no seu e-mail.
-- n: d
-  titulo: Hospedagem e domínio
-  texto: Coloco no ar com HTTPS, no seu domínio ou num endereço gratuito, e cuido das atualizações.
-passos:
-- n: '01'
-  titulo: Conversa
-  texto: Você me conta do negócio, manda fotos e textos. Se não tiver texto, eu escrevo.
-- n: '02'
-  titulo: Primeira versão
-  texto: Em poucos dias você vê o site funcionando, no computador e no celular.
-- n: '03'
-  titulo: Ajustes
-  texto: Mudamos o que precisar até ficar com a sua cara.
-- n: '04'
-  titulo: No ar
-  texto: Publico com HTTPS e te entrego um vídeo do site para divulgar.
-projects:
-- slug: toca-do-cuco
-  nome: Toca do Cuco
-  nicho: Banda de música
-  tag: Banda · Recife
-  host: tocadocuco.duckdns.org
-  url: https://tocadocuco.duckdns.org/
-  yt: https://www.youtube.com/watch?v=PF5lrPWg60A
-  titulo: Um site que abre como um show.
-  lead: 'Site da banda de cumbia, carimbó e brega: a abertura se move com a rolagem, a galeria mostra o palco e quem quer contratar pede o show direto pela página.'
-  meta: 'Site da banda Toca do Cuco, do Recife: abertura animada, galeria, press kit e pedido de show pelo WhatsApp. Projeto da wandercodes.'
-  pra_titulo: Pra uma banda que precisa ser encontrada e contratada.
-  pra:
-  - A Toca do Cuco nasceu em 2016, no Recife, e toca cumbia colombiana, carimbó paraense, lambada, brega nordestino e calypso caribenho. Quem procura a banda são produtores, organizadores de eventos e imprensa.
-  - 'O site foi pensado pra isso: mostrar o som e o visual logo de cara e deixar o caminho até o pedido de show bem curto.'
-  feitos:
-  - titulo: Abertura cinematográfica
-    texto: A tela de abertura se move conforme você rola a página, do palco até a banda.
-  - titulo: A banda
-    texto: Apresentação com a história, o repertório e o link pro Instagram.
-  - titulo: Ao vivo
-    texto: Espaço pros vídeos dos shows, com atalhos pro YouTube e pro Instagram da banda.
-  - titulo: Galeria
-    texto: Fotos da banda dentro e fora do palco, que abrem em tela cheia.
-  - titulo: Agenda e press kit
-    texto: Lugar pras próximas datas e pedido de material pra imprensa e produtores.
-  - titulo: Contratar um show
-    texto: Formulário com nome, e-mail, WhatsApp e detalhes do evento, que chega por e-mail, além do botão de WhatsApp sempre à mão.
-  galeria_alt:
-  - Abertura do site com o palco da banda
-  - Seção A banda
-  - Galeria de fotos, em mosaico
-  - Galeria de fotos, mais imagens
-  cel_alt:
-  - Site da Toca do Cuco no celular
-  - Galeria da Toca do Cuco no celular
-  conceito: false
-- slug: casa-bacurau
-  nome: Casa Bacurau
-  nicho: Espaço cultural
-  tag: Espaço cultural · Santo Amaro, Recife
-  host: casabacurau.com.br
-  url: https://casabacurau.com.br/
-  yt: https://www.youtube.com/watch?v=d-goyrjrlYI
-  titulo: Um site com a cara do estrago.
-  lead: 'Site completo do espaço cultural: agenda de eventos com venda de ingressos, lojinha com carrinho, álbum de fotos do rolê e área de administração, no domínio próprio casabacurau.com.br.'
-  meta: 'Site da Casa Bacurau, espaço cultural em Santo Amaro, Recife: agenda com ingressos, lojinha, fotos do rolê e domínio próprio. Projeto da wandercodes.'
-  pra_titulo: Pra uma casa que vive de programação toda semana.
-  pra:
-  - A Casa Bacurau, a Casinha pra quem frequenta, é um espaço cultural em Santo Amaro, no coração do Recife, com shows, discotecagem, bar, noites de jogos, karaokê e comida.
-  - Quem chega no site quer saber o que rola, comprar o ingresso, achar o endereço e os horários e, se der, levar um pedaço da casa pra casa. O site junta tudo isso no mesmo lugar, com o visual vermelho e preto da Bacurau.
-  feitos:
-  - titulo: Agenda e ingressos
-    texto: Programação da semana com venda de ingresso, pela Shotgun, e links pro Instagram.
-  - titulo: Lojinha
-    texto: Itens pra usar, presentear ou colecionar, com carrinho de compras.
-  - titulo: Fotos do rolê
-    texto: Álbum de fotos que abre em tela cheia, com link pro álbum completo.
-  - titulo: Área de administração
-    texto: Painel pra equipe cuidar do conteúdo do site.
-  - titulo: Endereço, horários e cardápio
-    texto: Endereço, horário de cada dia, botão de como chegar, e o cardápio completo e o de happy hour.
-  - titulo: Domínio próprio
-    texto: No ar em casabacurau.com.br, com HTTPS, botão de WhatsApp e redes sociais.
-  galeria_alt:
-  - Seção A Casa
-  - Lojinha da Casa Bacurau
-  - Fotos do rolê
-  - Endereço, horários e redes sociais
-  cel_alt:
-  - Site da Casa Bacurau no celular
-  - Lojinha da Casa Bacurau no celular
-  conceito: false
-- slug: dra-niedja
-  nome: Dra. Niedja Wanderley
-  nicho: Consultório pediátrico
-  tag: Consultório pediátrico · Graças, Recife
-  host: draniedja.duckdns.org
-  url: https://draniedja.duckdns.org/
-  yt: https://www.youtube.com/watch?v=OtBZA78j4-E
-  titulo: Um site acolhedor pra quem cuida de crianças.
-  lead: 'Site leve de uma página para uma pediatra com mais de 30 anos de consultório: apresentação, atendimento, fotos do consultório, avaliações das famílias e agendamento pelo WhatsApp, dentro das regras do CFM.'
-  meta: 'Site da pediatra Dra. Niedja Wanderley, no Recife: apresentação, atendimento, consultório, avaliações das famílias e agendamento pelo WhatsApp. Projeto da wandercodes.'
-  pra_titulo: Pra uma pediatra que as famílias já conhecem e precisam achar.
-  pra:
-  - A Dra. Niedja Wanderley acompanha as crianças do Recife há mais de 30 anos, desde a alta da maternidade até os 14 anos, no consultório das Graças.
-  - O site apresenta a médica, explica como é o acompanhamento e leva a mãe ou o pai direto pro WhatsApp pra agendar. Por ser publicidade médica, o texto foi escrito dentro das regras do CFM, com CRM e RQE à mostra.
-  feitos:
-  - titulo: Quem é a médica
-    texto: Formação, trajetória e títulos, contados com a voz dela.
-  - titulo: Como é o acompanhamento
-    texto: Puericultura, consulta de pediatria, do recém-nascido ao adolescente e teleconsulta.
-  - titulo: Consultório
-    texto: Galeria com fotos do espaço, pensado pra a criança chegar à vontade.
-  - titulo: Avaliações das famílias
-    texto: Depoimentos vindos do Doctoralia, com link pra ver todas as opiniões.
-  - titulo: Horários e endereço
-    texto: Horário de cada dia, endereço nas Graças e botão pra abrir no mapa.
-  - titulo: Agendamento pelo WhatsApp
-    texto: Botão em vários pontos da página, que abre a conversa com a mensagem pronta.
-  galeria_alt:
-  - Apresentação da médica
-  - Como é o acompanhamento
-  - Galeria do consultório
-  - Avaliações das famílias
-  cel_alt:
-  - Site da Dra. Niedja no celular
-  - Seção de atendimento no celular
-  conceito: false
-- slug: empresarial-aurora
-  nome: Empresarial Aurora
-  nicho: Projeto conceito
-  tag: Projeto conceito · Recife
-  host: empresarial-aurora.108-174-149-90.sslip.io
-  url: https://empresarial-aurora.108-174-149-90.sslip.io/
-  yt: ''
-  conceito: true
-  titulo: Uma torre de vidro que sobe até a vista.
-  lead: 'Projeto conceito: site de demonstração de um empreendimento corporativo fictício no Recife. A abertura sobe pela fachada de vidro até a vista da cidade e do mar, com salas de 32 a 64 m² e lajes corporativas de 420 m². Não é um cliente real.'
-  meta: 'Empresarial Aurora, projeto conceito da wandercodes: site de demonstração de uma torre corporativa fictícia no Recife, com abertura cinematográfica, salas de 32 a 64 m² e lajes de 420 m².'
-  pra_titulo: Pra mostrar o tipo de site que dá pra fazer pra um empreendimento.
-  pra:
-  - O Empresarial Aurora é um empreendimento fictício, criado como vitrine de demonstração da wandercodes. O público imaginado são corretores, imobiliárias e incorporadoras.
-  - O visual é noturno e sofisticado, com acento dourado. A tipografia do site é Fraunces com Manrope; o brief original pedia Instrument Serif e Manrope. O conceito da abertura é subir pela fachada de vidro até a vista da cidade e do mar.
-  feitos:
-  - titulo: Abertura cinematográfica
-    texto: A rolagem sobe pela fachada de vidro da torre até a vista da cidade e do mar.
-  - titulo: O empreendimento
-    texto: Apresentação de uma torre corporativa no Recife, em clima noturno e sofisticado.
-  - titulo: Salas e lajes
-    texto: Salas de 32 a 64 m² e lajes corporativas de 420 m².
-  - titulo: Visita e contato
-    texto: Passos para agendar uma visita, com formulário e botão de WhatsApp.
-  - titulo: Projeto conceito
-    texto: O rodapé deixa claro que é um empreendimento fictício, um site de demonstração criado pela wandercodes.
-  galeria_alt:
-  - Abertura do site, subindo pela fachada de vidro
-  - Seção O empreendimento
-  - Seção Salas e lajes
-  - Formulário para agendar visita
-  cel_alt:
-  - Site do Empresarial Aurora no celular
-  - Seção de visita no celular
+  telefone: "+55 81 99490-8227"
+  whatsapp: "5581994908227"
+
+hero:
+  # Resumo do CV (versão DevOps), em primeira pessoa curta.
+  pitch: "Profissional de DevOps e automação de infraestrutura, com experiência em pipelines de CI/CD no GitLab, containers Docker, servidores Linux e Windows Server, automação com Python, PowerShell e cron, e monitoramento de sistemas em produção."
+  complemento: "Atuo no Governo de Pernambuco (Empetur), automatizando infraestrutura, bancos de dados e backups. Mestrado em Ciência da Computação pela UFPE."
+
+skills:
+  - label: CI/CD e versionamento
+    itens: [GitLab CI/CD, Git, Revisão de código, Testes automatizados em pipeline]
+  - label: Containers e infra
+    itens: [Docker, Docker Compose, Linux, Windows Server, VPS, Nginx]
+  - label: Scripts e automação
+    itens: [Python, PowerShell, shell, cron, Windows Task Scheduler, Airflow]
+  - label: Observabilidade
+    itens: [Datadog, Análise de logs, Dashboards de desempenho, Alertas]
+  - label: Nuvem
+    itens: [GCP (Cloud Functions, BigQuery), AWS]
+  - label: Bancos de dados
+    itens: [PostgreSQL, MySQL, SQL Server (administração e backups automatizados)]
+  - label: Na minha VPS
+    itens: [Caddy, Let's Encrypt, ufw, fail2ban, unattended-upgrades, Docker Compose, cron, Rails]
+  - label: Ferramentas de IA
+    itens: [Claude (Claude Code), Cursor, OpenAI API, LangChain]
+
+experiencia:
+  - empresa: Empetur – Governo de Pernambuco
+    cargo: Infraestrutura e Automação de Sistemas
+    periodo: "set/2025 – atual"
+    destaques:
+      - Gerencio versionamento e pipelines de CI/CD no GitLab.
+      - Automatizo rotinas de infraestrutura e integrações entre APIs e bancos PostgreSQL e MySQL.
+      - Administro bancos de dados com backups automatizados e restauração testada.
+      - Monitoro desempenho e saúde dos sistemas com análise de logs (cron e Python) e dashboards.
+      - Opero serviços em GCP (Cloud Functions, BigQuery) e AWS.
+  - empresa: Campello & Siqueira
+    cargo: Desenvolvedor DevOps
+    periodo: "jan/2024 – abr/2025"
+    destaques:
+      - Automatizei cargas diárias com DAGs no Airflow, incluindo orquestração e monitoramento.
+      - Implementei testes automatizados de qualidade de dados em cada etapa dos pipelines.
+      - Desenvolvi conectores de API para sincronizar e validar dados entre sistemas.
+      - Otimizei consultas e transformações SQL em BigQuery e PostgreSQL.
+  - empresa: Softex / UFPE
+    cargo: Residente em Desenvolvimento de Software
+    periodo: "jan/2023 – jan/2024"
+    destaques:
+      - Construí serviços de coleta e monitoramento em Flask com APIs REST e WebSocket.
+      - Processei telemetria de braço robótico e sensores com Python e Spark.
+  - empresa: WanderCodes (autônomo)
+    cargo: Desenvolvedor
+    periodo: "fev/2020 – nov/2022"
+    destaques:
+      - Desenvolvimento web, integração de APIs e publicação de aplicações em servidores Linux.
+  - empresa: Prefeitura do Recife
+    cargo: Estagiário de Robótica
+    periodo: "2017 – 2019"
+    destaques:
+      - Ensino de programação em Python.
+
+casos:
+  - slug: hospedagem
+    rotulo: "Caso 01"
+    titulo: Vários sites em uma VPS, com HTTPS, firewall e backup
+    resumo: "Opero uma VPS Linux (Ubuntu) que hospeda sites e aplicações de projetos meus, cada um isolado no seu próprio projeto Docker Compose e atrás de um único proxy reverso."
+    blocos:
+      - titulo: Deploy e isolamento
+        itens:
+          - Um projeto Docker Compose por site, com restart automático (unless-stopped) e limite de memória nos containers dos sites estáticos e do proxy.
+          - Sites estáticos servidos por Caddy em containers leves, com os arquivos montados somente para leitura.
+          - Aplicações com serviços próprios, como uma loja em Node.js com MySQL e healthcheck.
+      - titulo: Proxy reverso e HTTPS
+        itens:
+          - Caddy como proxy reverso único, com um arquivo de configuração por domínio.
+          - Certificados Let's Encrypt emitidos e renovados automaticamente.
+          - Redirecionamento de HTTP para HTTPS e compressão gzip.
+          - Validação da configuração (caddy validate) antes de cada reload.
+      - titulo: Segurança
+        itens:
+          - Firewall ufw com entrada negada por padrão, liberando só SSH, HTTP e HTTPS.
+          - fail2ban com jail para o sshd.
+          - unattended-upgrades configurado para atualizações de segurança, sem reinício automático.
+          - Aplicações escutando apenas em localhost, expostas só pelo proxy.
+      - titulo: Backup diário
+        itens:
+          - Rotina via cron todo dia às 03:30.
+          - Dump dos bancos MySQL e PostgreSQL direto dos containers em execução.
+          - Cópia do volume do n8n, das configurações e dos aplicativos (sem dependências reconstruíveis, vídeos e logs).
+          - Retenção de 7 dias, sem nunca apagar o último backup bem-sucedido.
+          - "Proteções no script: trava contra execução simultânea, limite de tamanho e espaço livre mínimo em disco, e log de cada execução."
+    stack: [Ubuntu, Docker, Docker Compose, Caddy, Let's Encrypt, ufw, fail2ban, unattended-upgrades, cron, shell]
+  - slug: este-portfolio
+    rotulo: "Caso 02"
+    titulo: Este portfólio, em Rails, em produção na mesma VPS
+    resumo: "O próprio site é um exemplo do que eu entrego: uma aplicação Rails empacotada e operada com as mesmas práticas da VPS."
+    blocos:
+      - titulo: Aplicação
+        itens:
+          - Rails 8.1 e Ruby 3.4, sem banco de dados e sem pipeline de assets.
+          - Conteúdo em YAML, renderizado por um controller e parciais.
+          - Rotas de health check (/up), sitemap e robots.
+      - titulo: Container e operação
+        itens:
+          - Imagem Docker multi-stage, com Puma, rodando como usuário sem privilégios.
+          - HEALTHCHECK na imagem e limite de memória de 512 MB no Compose.
+          - Segredos em arquivo .env fora do Git; repositório com Git local.
+          - Atrás do Caddy, com HTTPS automático.
+      - titulo: Status ao vivo
+        itens:
+          - O indicador no topo da página consulta a rota /up desta própria aplicação a cada visita.
+    stack: [Ruby on Rails 8.1, Ruby 3.4, Puma, Docker multi-stage, Docker Compose, Caddy]
+
+sites_hospedados:
+  intro: "Sites que hospedo e opero nessa infraestrutura:"
+  lista:
+    - nome: Toca do Cuco
+      tipo: Banda de música
+      url: https://tocadocuco.duckdns.org/
+    - nome: Dra. Niedja Wanderley
+      tipo: Consultório pediátrico
+      url: https://draniedja.duckdns.org/
+    - nome: Casa Bacurau
+      tipo: Espaço cultural, com loja
+      url: https://casabacurau.com.br/
+    - nome: WanderCodes
+      tipo: Criação de sites
+      url: https://wandercodes.duckdns.org/
+
+outros_projetos:
+  - nome: Chatbot de suporte interno
+    ano: "2025"
+    texto: "Python, FastAPI, LangChain e OpenAI API; histórico em PostgreSQL, busca semântica com FAISS, empacotado em Docker e monitorado com Datadog."
+  - nome: Pipeline de dados com Airflow, Spark e Delta Lake
+    ano: "2026"
+    texto: "Ambiente completo orquestrado com Docker Compose (Airflow, Spark, Delta Lake), reproduzível com um único comando."
+  - nome: Recife Faixa Azul com PySpark
+    ano: "2025"
+    texto: "Ingestão de dados abertos da prefeitura, validações de integridade e análise de velocidade por via e horário."
+
+educacao:
+  - instituicao: UFPE, Recife
+    curso: Mestrado em Ciência da Computação
+    periodo: "2024 – 2026"
+  - instituicao: UFPE, Recife
+    curso: Especialização em Robótica e Inteligência Artificial
+    periodo: "2023"
+  - instituicao: UPE, Recife
+    curso: Engenharia Mecânica (Mecatrônica)
+    periodo: "2022"
+idiomas: Inglês (avançado), espanhol (intermediário), português (nativo)

@@ -1,0 +1,21 @@
+<section class="sec" id="experiencia">
+  <div class="wrap">
+    <p class="prompt">$ git log --oneline experiencia</p>
+    <h2>Experiência</h2>
+    <ol class="linha">
+      <% Site.experiencia.each do |e| %>
+      <li class="marco">
+        <div class="marco-topo">
+          <h3><%= e["empresa"] %></h3>
+          <span class="periodo"><%= e["periodo"] %></span>
+        </div>
+        <p class="cargo"><%= e["cargo"] %></p>
+        <ul class="lista">
+          <% e["destaques"].each do |d| %><li><%= d %></li>
+          <% end %>
+        </ul>
+      </li>
+      <% end %>
+    </ol>
+  </div>
+</section>
